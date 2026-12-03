@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.theluckystrike/homebrew-formulae-macos-packages-mcp",
+  "title": "Homebrew Formulae and macOS Packages MCP",
+  "description": "Live Homebrew API for formula details, cask metadata, search, top installs, and dependencies.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/theluckystrike/homebrew-formulae-macos-packages-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/homebrew-formulae-macos-packages-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://homebrew-formulae-macos-packages-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
+}

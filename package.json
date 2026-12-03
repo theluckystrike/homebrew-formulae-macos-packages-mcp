@@ -1,0 +1,55 @@
+{
+  "name": "homebrew-formulae-macos-packages-mcp",
+  "version": "1.0.0",
+  "description": "Live Homebrew Formulae API for macOS and Linux formula details, cask details, search, top installs, and dependencies over MCP.",
+  "type": "module",
+  "license": "MIT",
+  "author": "theluckystrike",
+  "mcpName": "io.github.theluckystrike/homebrew-formulae-macos-packages-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theluckystrike/homebrew-formulae-macos-packages-mcp"
+  },
+  "homepage": "https://www.mcpstamp.com/free-servers/homebrew-formulae-macos-packages-mcp/",
+  "bin": {
+    "homebrew-formulae-macos-packages-mcp": "dist/stdio.js"
+  },
+  "main": "dist/stdio.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && vitest run",
+    "start": "node dist/stdio.js",
+    "deploy": "wrangler deploy --config wrangler.toml",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^3.2.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "homebrew",
+    "macos",
+    "brew",
+    "formulae",
+    "casks",
+    "packages",
+    "devops",
+    "cloudflare-workers"
+  ]
+}
